@@ -1,0 +1,22 @@
+main{
+    width: fit-content;
+    height: 110%;
+}
+
+.main-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 0.2fr 1fr;
+  .top{
+    grid-column: 1/2;
+    grid-row: 1/2;
+  }
+  .complex-formula{
+    grid-column: 1/2;
+    grid-row: 3/4;
+  }
+  .regular-formula{
+    grid-column: 1/2;
+    grid-row: 2/3;
+  }
+}
